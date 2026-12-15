@@ -1,0 +1,96 @@
+{
+ "data_source": "real: D2 manifest (GRIP-1.0 real, development folds 0-4), 18,493 images",
+ "rows": 18493,
+ "mode": "timing",
+ "dp_variant": "crop_w3.8",
+ "torch": "2.9.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "batch": 64,
+ "workers": 14,
+ "encoders": {
+  "vitb": {
+   "weights_sha256": "9835b834bbfdaf92aea69f26f77eea68cd49bf3afce6cc6337171c60731c7443",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9997932314872742,
+    "mean_cosine": 0.9999507069587708
+   },
+   "ms_per_image_pipeline": 1.087,
+   "ms_per_image_network": 0.541,
+   "size": {
+    "parameters": 86583552,
+    "layers": 12,
+    "layer_kind": "transformer blocks",
+    "hidden_size": 768,
+    "registers": 4
+   }
+  },
+  "vitl": {
+   "weights_sha256": "48669b37edafcfae7f247fb7efd80b96f2eb08657f972b215902d3c0f499be75",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9997878074645996,
+    "mean_cosine": 0.9999614953994751
+   },
+   "ms_per_image_pipeline": 2.193,
+   "ms_per_image_network": 1.739,
+   "size": {
+    "parameters": 304372736,
+    "layers": 24,
+    "layer_kind": "transformer blocks",
+    "hidden_size": 1024,
+    "registers": 4
+   }
+  },
+  "fingervit": {
+   "weights_sha256": "d386f7acae9289c075ccf3560976a3e2519da13d82cecb6aa72a0d490d208fc2",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9999993443489075,
+    "mean_cosine": 1.0
+   },
+   "ms_per_image_pipeline": 16.641,
+   "ms_per_image_network": 16.183,
+   "size": {
+    "parameters": 1136486912,
+    "layers": 40,
+    "layer_kind": "transformer blocks",
+    "hidden_size": 1536,
+    "registers": 4
+   }
+  },
+  "deepprint": {
+   "weights_sha256": "2683a04427bacd54adc00cfdc97474625b1e11e5a9e6672c5129f033018f8a28",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9999997019767761,
+    "mean_cosine": 1.0
+   },
+   "ms_per_image_pipeline": 8.69,
+   "ms_per_image_network": 1.618,
+   "size": {
+    "parameters": 66120672,
+    "parameters_checkpoint": 71516742,
+    "layers": 197,
+    "layer_kind": "convolution and linear layers of the embedding path"
+   }
+  },
+  "ctrlvit": {
+   "weights_sha256": "a4df7eb427901788e23ad0e3223ecabcac5ad39e83d08198f652c2cd6d3b8cc5",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9999996423721313,
+    "mean_cosine": 1.0
+   },
+   "ms_per_image_pipeline": 2.066,
+   "ms_per_image_network": 1.426,
+   "size": {
+    "parameters": 86580480,
+    "layers": 12,
+    "layer_kind": "transformer blocks",
+    "hidden_size": 768,
+    "registers": 0
+   }
+  }
+ }
+}

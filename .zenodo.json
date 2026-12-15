@@ -1,0 +1,29 @@
+{
+  "title": "Non-identity attribute leakage in cancelable fingerprint templates: evaluation code and aggregate results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Evaluation code and per-split aggregate results for the article \"Non-identity attribute leakage in cancelable fingerprint templates from vision transformers and the limits of linear concept erasure\" (S. F. Pur and S. Sagiroglu).</p><p>The code measures how well attackers infer acquisition source, device code, impression type and NFIQ 2 quality tier from raw, randomly projected, BioHashed and whitened fingerprint embeddings of five encoders, before and after linear concept erasure. The record contains the attrleak package and scripts, unit tests, split manifests, the fine-tuning script of the control encoder ctrl-vit with the record of its run and its training list, encoder provenance, and the aggregate records of every run.</p><p>It contains no fingerprint images, no embeddings and no model weights. The images are available from their original providers under their licence terms.</p>",
+  "creators": [
+    {
+      "name": "Pur, Sezai Furkan",
+      "affiliation": "Gazi University",
+      "orcid": "0000-0002-2040-1827"
+    },
+    {
+      "name": "Sagiroglu, Seref",
+      "affiliation": "Gazi University",
+      "orcid": "0000-0003-0805-5818"
+    }
+  ],
+  "keywords": [
+    "biometric template protection",
+    "cancelable biometrics",
+    "attribute inference",
+    "fingerprint recognition",
+    "concept erasure",
+    "vision transformer",
+    "privacy"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}

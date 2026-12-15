@@ -1,0 +1,146 @@
+{
+ "data_source": "real: D2 manifest (GRIP-1.0 real, development folds 0-4), 18,493 images",
+ "rows": 18493,
+ "geometry": {
+  "block": 16,
+  "rel": 0.25,
+  "min_fg": 0.05
+ },
+ "torch": "2.9.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "encoders": {
+  "ctrlvit": {
+   "weights_sha256": "a4df7eb427901788e23ad0e3223ecabcac5ad39e83d08198f652c2cd6d3b8cc5",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.9999996423721313,
+    "mean_cosine": 1.0
+   },
+   "pad": {
+    "shape": [
+     18493,
+     768
+    ],
+    "seconds": 40.9,
+    "sha256": "4f9017e902cb90bc3e9b4c8a816ee1baa972f2728f476440ee0578d0df2665e1",
+    "selftest": {
+     "same_mean": 0.5448889464009553,
+     "diff_mean": 0.010508274297229945
+    },
+    "cosine_to_original_mean": 0.9516147971153259
+   },
+   "crop": {
+    "shape": [
+     18493,
+     768
+    ],
+    "seconds": 53.7,
+    "sha256": "b7992861637d6d14007bba211663fa62961477b46e5d752fade92a3e5d39a8fb",
+    "selftest": {
+     "same_mean": 0.5104509022627026,
+     "diff_mean": 0.021044046405586415
+    },
+    "cosine_to_original_mean": 0.8631170392036438
+   }
+  },
+  "vitb": {
+   "weights_sha256": "9835b834bbfdaf92aea69f26f77eea68cd49bf3afce6cc6337171c60731c7443",
+   "orig_check": {
+    "rows": 2055,
+    "min_cosine": 0.999966025352478,
+    "mean_cosine": 0.9999998807907104
+   },
+   "pad": {
+    "shape": [
+     18493,
+     768
+    ],
+    "seconds": 20.5,
+    "sha256": "37cbec456fd99f43f98d825c7afd999c78a7aee316d30ab7bb58af3f17180f6d",
+    "selftest": {
+     "same_mean": 0.20497200247552247,
+     "diff_mean": 0.014051382972393184
+    },
+    "cosine_to_original_mean": 0.9610292911529541
+   },
+   "crop": {
+    "shape": [
+     18493,
+     768
+    ],
+    "seconds": 34.1,
+    "sha256": "43e0f6619ff138762a9f4ac19c2b387bcb3caedbc7ed6ff042c08d464397d926",
+    "selftest": {
+     "same_mean": 0.20335086710378528,
+     "diff_mean": 0.012556397531880066
+    },
+    "cosine_to_original_mean": 0.9239088296890259
+   }
+  }
+ },
+ "crop_by_source": {
+  "casia_ageing": {
+   "images": 330,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.6829268292682927,
+   "kept_area_median": 0.8292682926829268,
+   "kept_area_p90": 1.0
+  },
+  "casia_v5": {
+   "images": 11185,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.635790627569197,
+   "kept_area_median": 0.8089887640449438,
+   "kept_area_p90": 0.9550561797752809
+  },
+  "crossmatch": {
+   "images": 232,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.5435978835978835,
+   "kept_area_median": 0.6349206349206349,
+   "kept_area_p90": 0.7936507936507936
+  },
+  "fvc2000": {
+   "images": 144,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.7857142857142857,
+   "kept_area_median": 1.0,
+   "kept_area_p90": 1.0
+  },
+  "fvc2002": {
+   "images": 176,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.6092948894646893,
+   "kept_area_median": 0.8247422680412371,
+   "kept_area_p90": 1.0
+  },
+  "polyu_cross": {
+   "images": 2976,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.7081392162236229,
+   "kept_area_median": 0.8780487804878049,
+   "kept_area_p90": 1.0
+  },
+  "sd301": {
+   "images": 375,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.343104,
+   "kept_area_median": 0.8216666666666667,
+   "kept_area_p90": 1.0
+  },
+  "sd302": {
+   "images": 2795,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.38192,
+   "kept_area_median": 0.6465066666666667,
+   "kept_area_p90": 1.0
+  },
+  "uareu": {
+   "images": 280,
+   "foreground_found": 1.0,
+   "kept_area_p10": 0.803680981595092,
+   "kept_area_median": 0.901840490797546,
+   "kept_area_p90": 1.0
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "images": 18493,
+ "fingers": 3140,
+ "qual_cuts": [
+  31.0,
+  46.0
+ ],
+ "per_source": {
+  "casia_ageing": {
+   "images": 330,
+   "fingers": 11,
+   "groups": 6,
+   "nfiq2_mean": 17.7,
+   "nfiq2_n": 330
+  },
+  "casia_v5": {
+   "images": 11185,
+   "fingers": 2237,
+   "groups": 499,
+   "nfiq2_mean": 37.43722053299946,
+   "nfiq2_n": 11182
+  },
+  "crossmatch": {
+   "images": 232,
+   "fingers": 29,
+   "groups": 9,
+   "nfiq2_mean": 72.5646551724138,
+   "nfiq2_n": 232
+  },
+  "fvc2000": {
+   "images": 144,
+   "fingers": 18,
+   "groups": 18,
+   "nfiq2_mean": 46.541666666666664,
+   "nfiq2_n": 144
+  },
+  "fvc2002": {
+   "images": 176,
+   "fingers": 22,
+   "groups": 22,
+   "nfiq2_mean": 47.502857142857145,
+   "nfiq2_n": 175
+  },
+  "polyu_cross": {
+   "images": 2976,
+   "fingers": 336,
+   "groups": 336,
+   "nfiq2_mean": 46.794018817204304,
+   "nfiq2_n": 2976
+  },
+  "sd301": {
+   "images": 375,
+   "fingers": 39,
+   "groups": 17,
+   "nfiq2_mean": 51.50933333333333,
+   "nfiq2_n": 375
+  },
+  "sd302": {
+   "images": 2795,
+   "fingers": 413,
+   "groups": 175,
+   "nfiq2_mean": 43.75540345821326,
+   "nfiq2_n": 2776
+  },
+  "uareu": {
+   "images": 280,
+   "fingers": 35,
+   "groups": 7,
+   "nfiq2_mean": 50.04642857142857,
+   "nfiq2_n": 280
+  }
+ },
+ "src": {
+  "images": 18493,
+  "fingers": 3140,
+  "classes": {
+   "casia_ageing": 330,
+   "casia_v5": 11185,
+   "crossmatch": 232,
+   "fvc2000": 144,
+   "fvc2002": 176,
+   "polyu_cross": 2976,
+   "sd301": 375,
+   "sd302": 2795,
+   "uareu": 280
+  }
+ },
+ "dev": {
+  "images": 2795,
+  "fingers": 413,
+  "classes": {
+   "C": 412,
+   "E": 378,
+   "G": 127,
+   "K": 181,
+   "M": 409,
+   "P": 49,
+   "R": 205,
+   "S": 208,
+   "U": 413,
+   "V": 413
+  }
+ },
+ "imp": {
+  "images": 3170,
+  "fingers": 452,
+  "classes": {
+   "plain": 824,
+   "roll": 1821,
+   "slap": 525
+  }
+ },
+ "qual": {
+  "images": 11182,
+  "fingers": 2237,
+  "classes": {
+   "q1_low": 3823,
+   "q2_mid": 3879,
+   "q3_high": 3480
+  }
+ },
+ "qual_nfiq2": {
+  "mean": 37.43722053299946,
+  "sd": 17.28560426771976,
+  "min": 0.0,
+  "max": 93.0
+ },
+ "groups_total": 1089
+}

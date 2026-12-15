@@ -1,0 +1,25 @@
+{
+ "data_source": "real: D2 manifest (GRIP-1.0 real, development folds 0-4), 18,493 images",
+ "rows": 18493,
+ "torch": "2.9.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "recipe": "ctrl-vit's: torchvision Resize((224,224)), ImageNet mean/std, fp32, TF32 off, CLS, L2",
+ "ctrl_recipe_check": {
+  "rows": 2055,
+  "min_cosine": 0.9999996423721313,
+  "mean_cosine": 1.0
+ },
+ "dinov2b": {
+  "repo": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "dim": 768,
+  "selftest": {
+   "same_mean": 0.8559263845682145,
+   "diff_mean": 0.6852455906867981
+  },
+  "embedding_sha256": "8ae9616934dbe160363969f96da0bc6662b00a651cc9db6d0484a0da740cb98e",
+  "file_sha256": "338ad49670c951e493e6a99b1fc0e449c4c76efceb23719920ffa972f0158ba5"
+ },
+ "seconds": 118.6
+}

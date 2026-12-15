@@ -1,0 +1,329 @@
+{
+ "nfiq2": "2.3.0 (commit 76b8c4e), Ubuntu 24.04 package nfiq2_2.3.0-1_ubuntu24_amd64.deb",
+ "input": "8-bit grey PNG declaring 500 ppi, no resampling",
+ "images": 18493,
+ "scored": 18470,
+ "resampled_any": 0,
+ "errors": {
+  "Error: NFIQ2 computeUnifiedQualityScore returned an error code: Width is too large after t": 17,
+  "Error: NFIQ2 computeUnifiedQualityScore returned an error code: Cannot compute Orientation": 3,
+  "Error: NFIQ2 computeUnifiedQualityScore returned an error code: Could not create feature s": 3
+ },
+ "by_source": {
+  "casia_ageing": {
+   "images": 330,
+   "scored": 330,
+   "mean_new": 17.7,
+   "mean_old": 18.072948328267476,
+   "declared_dpi": {
+    "-1.0": 330
+   },
+   "formats": {
+    "BMP": 330
+   },
+   "modes": {
+    "L": 330
+   }
+  },
+  "casia_v5": {
+   "images": 11185,
+   "scored": 11182,
+   "mean_new": 37.43722053299946,
+   "mean_old": 36.82747518111081,
+   "declared_dpi": {
+    "-1.0": 11185
+   },
+   "formats": {
+    "BMP": 11185
+   },
+   "modes": {
+    "L": 11185
+   }
+  },
+  "crossmatch": {
+   "images": 232,
+   "scored": 232,
+   "mean_new": 72.5646551724138,
+   "mean_old": 71.77155172413794,
+   "declared_dpi": {
+    "500.0": 232
+   },
+   "formats": {
+    "TIFF": 232
+   },
+   "modes": {
+    "P": 232
+   }
+  },
+  "fvc2000": {
+   "images": 144,
+   "scored": 144,
+   "mean_new": 46.541666666666664,
+   "mean_old": 46.75694444444444,
+   "declared_dpi": {
+    "1.0": 144
+   },
+   "formats": {
+    "TIFF": 144
+   },
+   "modes": {
+    "L": 144
+   }
+  },
+  "fvc2002": {
+   "images": 176,
+   "scored": 175,
+   "mean_new": 47.502857142857145,
+   "mean_old": 51.05113636363637,
+   "declared_dpi": {
+    "1.0": 176
+   },
+   "formats": {
+    "TIFF": 176
+   },
+   "modes": {
+    "L": 176
+   }
+  },
+  "polyu_cross": {
+   "images": 2976,
+   "scored": 2976,
+   "mean_new": 46.794018817204304,
+   "mean_old": 46.878696236559136,
+   "declared_dpi": {
+    "500.0": 2976
+   },
+   "formats": {
+    "TIFF": 2976
+   },
+   "modes": {
+    "L": 2976
+   }
+  },
+  "sd301": {
+   "images": 375,
+   "scored": 375,
+   "mean_new": 51.50933333333333,
+   "mean_old": 51.53066666666667,
+   "declared_dpi": {
+    "500.0": 375
+   },
+   "formats": {
+    "PNG": 375
+   },
+   "modes": {
+    "L": 375
+   }
+  },
+  "sd302": {
+   "images": 2795,
+   "scored": 2776,
+   "mean_new": 43.75540345821326,
+   "mean_old": 47.67413333333333,
+   "declared_dpi": {
+    "500.0": 2795
+   },
+   "formats": {
+    "PNG": 2795
+   },
+   "modes": {
+    "L": 2795
+   }
+  },
+  "uareu": {
+   "images": 280,
+   "scored": 280,
+   "mean_new": 50.04642857142857,
+   "mean_old": 50.46071428571429,
+   "declared_dpi": {
+    "500.0": 280
+   },
+   "formats": {
+    "TIFF": 280
+   },
+   "modes": {
+    "P": 280
+   }
+  }
+ },
+ "sd302_devices": {
+  "C": {
+   "images": 412,
+   "capture": [
+    "roll"
+   ],
+   "declared_dpi": {
+    "500.0": 412
+   },
+   "sizes_top": {
+    "800x750": 412
+   },
+   "n_sizes": 1,
+   "scored": 412,
+   "mean_new": 41.04368932038835
+  },
+  "E": {
+   "images": 378,
+   "capture": [
+    "roll"
+   ],
+   "declared_dpi": {
+    "500.0": 378
+   },
+   "sizes_top": {
+    "800x750": 378
+   },
+   "n_sizes": 1,
+   "scored": 378,
+   "mean_new": 31.235449735449734
+  },
+  "G": {
+   "images": 127,
+   "capture": [
+    "roll"
+   ],
+   "declared_dpi": {
+    "500.0": 127
+   },
+   "sizes_top": {
+    "961x512": 127
+   },
+   "n_sizes": 1,
+   "scored": 110,
+   "mean_new": 32.154545454545456
+  },
+  "K": {
+   "images": 181,
+   "capture": [
+    "plain"
+   ],
+   "declared_dpi": {
+    "500.0": 181
+   },
+   "sizes_top": {
+    "248x319": 181
+   },
+   "n_sizes": 1,
+   "scored": 181,
+   "mean_new": 33.28729281767956
+  },
+  "M": {
+   "images": 409,
+   "capture": [
+    "plain"
+   ],
+   "declared_dpi": {
+    "500.0": 409
+   },
+   "sizes_top": {
+    "256x360": 409
+   },
+   "n_sizes": 1,
+   "scored": 407,
+   "mean_new": 48.73218673218673
+  },
+  "P": {
+   "images": 49,
+   "capture": [
+    "plain"
+   ],
+   "declared_dpi": {
+    "500.0": 49
+   },
+   "sizes_top": {
+    "320x480": 49
+   },
+   "n_sizes": 1,
+   "scored": 49,
+   "mean_new": 45.816326530612244
+  },
+  "R": {
+   "images": 205,
+   "capture": [
+    "slap"
+   ],
+   "declared_dpi": {
+    "500.0": 205
+   },
+   "sizes_top": {
+    "256x368": 2,
+    "256x361": 2,
+    "256x373": 2,
+    "256x379": 2,
+    "256x467": 2
+   },
+   "n_sizes": 192,
+   "scored": 205,
+   "mean_new": 50.765853658536585
+  },
+  "S": {
+   "images": 208,
+   "capture": [
+    "slap"
+   ],
+   "declared_dpi": {
+    "500.0": 208
+   },
+   "sizes_top": {
+    "256x409": 3,
+    "256x353": 2,
+    "256x356": 2,
+    "256x348": 2,
+    "256x339": 2
+   },
+   "n_sizes": 189,
+   "scored": 208,
+   "mean_new": 58.70673076923077
+  },
+  "U": {
+   "images": 413,
+   "capture": [
+    "roll"
+   ],
+   "declared_dpi": {
+    "500.0": 413
+   },
+   "sizes_top": {
+    "800x750": 413
+   },
+   "n_sizes": 1,
+   "scored": 413,
+   "mean_new": 47.18401937046005
+  },
+  "V": {
+   "images": 413,
+   "capture": [
+    "roll"
+   ],
+   "declared_dpi": {
+    "500.0": 413
+   },
+   "sizes_top": {
+    "800x750": 413
+   },
+   "n_sizes": 1,
+   "scored": 413,
+   "mean_new": 46.00968523002421
+  }
+ },
+ "agreement_all": {
+  "n": 17566,
+  "spearman": 0.9286889103970805
+ },
+ "casia_v5": {
+  "scored_new": 11182,
+  "scored_old": 11181,
+  "cuts_new": [
+   31.0,
+   46.0
+  ],
+  "cuts_old": [
+   30.0,
+   44.0
+  ],
+  "n_both": 11180,
+  "spearman": 0.8847040294862851,
+  "tier_agreement": 0.7459749552772809,
+  "kappa": 0.618668125961588
+ }
+}

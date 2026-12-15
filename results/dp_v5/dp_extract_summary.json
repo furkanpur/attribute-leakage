@@ -1,0 +1,81 @@
+{
+ "data_source": "real: D2 manifest (GRIP-1.0 real, development folds 0-4), 18,493 images",
+ "rows": 18493,
+ "weights_sha256": "2683a04427bacd54adc00cfdc97474625b1e11e5a9e6672c5129f033018f8a28",
+ "flx_commit": "7accfca",
+ "torch": "2.9.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "variants": {
+  "whole_w3.0": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 126.6,
+   "sha256": "407985a2d82a269c3dda2a406be53dcb15404a29c45f5c9ab63da6fa769a12e4",
+   "ms_per_image": 6.85,
+   "cosine_to_original_mean": 0.15811209380626678
+  },
+  "whole_w3.8": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 149.0,
+   "sha256": "dd4e02db170f8e4be26467d9b2ea058f635df31b9d9e3122029723c06a449fc7",
+   "ms_per_image": 8.06,
+   "cosine_to_original_mean": 0.15709428489208221
+  },
+  "whole_w4.8": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 190.4,
+   "sha256": "2ca6213f072d5975bb17f0d6e082c21cb2d068e350c9f21818547f7c0ae9421e",
+   "ms_per_image": 10.3,
+   "cosine_to_original_mean": 0.14763160049915314
+  },
+  "crop_w3.0": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 138.7,
+   "sha256": "843c21ead93c97981bb989d428787a9902452f36c9b14edf33afad31af3a6821",
+   "ms_per_image": 7.5,
+   "cosine_to_original_mean": 0.1463719755411148,
+   "foreground_found": 1.0,
+   "kept_area_median": 0.8089887640449438
+  },
+  "crop_w3.8": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 183.3,
+   "sha256": "ee9c92a09da85c197c688e9b7e417ff8d3226be9698dd99219d767f5865416f1",
+   "ms_per_image": 9.91,
+   "cosine_to_original_mean": 0.14512813091278076,
+   "foreground_found": 1.0,
+   "kept_area_median": 0.8089887640449438
+  },
+  "crop_w4.8": {
+   "shape": [
+    18493,
+    512
+   ],
+   "seconds": 725.6,
+   "sha256": "1c56df758f54622035cff7d9272a1131b6a1ba9ef008b0663a332bcfc2a41deb",
+   "ms_per_image": 39.24,
+   "cosine_to_original_mean": 0.14084498584270477,
+   "foreground_found": 1.0,
+   "kept_area_median": 0.8089887640449438
+  }
+ },
+ "orig_check": {
+  "rows": 2055,
+  "min_cosine": 0.999998927116394,
+  "mean_cosine": 1.0
+ }
+}

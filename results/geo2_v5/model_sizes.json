@@ -1,0 +1,41 @@
+{
+ "vitb": {
+  "weights_sha256": "9835b834bbfdaf92aea69f26f77eea68cd49bf3afce6cc6337171c60731c7443",
+  "parameters": 86583552,
+  "layers": 12,
+  "layer_kind": "transformer blocks",
+  "hidden_size": 768,
+  "registers": 4
+ },
+ "vitl": {
+  "weights_sha256": "48669b37edafcfae7f247fb7efd80b96f2eb08657f972b215902d3c0f499be75",
+  "parameters": 304372736,
+  "layers": 24,
+  "layer_kind": "transformer blocks",
+  "hidden_size": 1024,
+  "registers": 4
+ },
+ "fingervit": {
+  "weights_sha256": "d386f7acae9289c075ccf3560976a3e2519da13d82cecb6aa72a0d490d208fc2",
+  "parameters": 1136486912,
+  "layers": 40,
+  "layer_kind": "transformer blocks",
+  "hidden_size": 1536,
+  "registers": 4
+ },
+ "ctrlvit": {
+  "weights_sha256": "a4df7eb427901788e23ad0e3223ecabcac5ad39e83d08198f652c2cd6d3b8cc5",
+  "parameters": 86580480,
+  "layers": 12,
+  "layer_kind": "transformer blocks",
+  "hidden_size": 768,
+  "registers": 0
+ },
+ "deepprint": {
+  "weights_sha256": "2683a04427bacd54adc00cfdc97474625b1e11e5a9e6672c5129f033018f8a28",
+  "parameters": 66120672,
+  "parameters_checkpoint": 71516742,
+  "layers": 197,
+  "layer_kind": "convolution and linear layers of the embedding path"
+ }
+}
