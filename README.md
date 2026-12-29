@@ -43,9 +43,9 @@ lists the commands.
 The repository contains no fingerprint images, no embeddings and no model weights. The images are available from
 their original providers under their licence terms; `code/splits/partitions.csv` gives their relative paths in the
 compilation. Embeddings are biometric data: they were computed and analysed on an access-controlled server, inside
-containers without network access, and only aggregate statistics left it. DeepPrint is used through the publicly
-released flx weights. The ctrl-vit weights are available from the corresponding author on request for research use,
-because they were trained on licensed images.
+containers without network access. No embeddings left it; only aggregate results and image lists without image data
+were exported. DeepPrint is used through the publicly released flx weights. The ctrl-vit weights are available from
+the corresponding author on request for research use, because they were trained on licensed images.
 
 ## Citation and licence
 

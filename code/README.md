@@ -1,6 +1,6 @@
 # Non-identity attribute leakage in raw and cancelable fingerprint embeddings
 
-Evaluation code for the IJISS manuscript *Non-identity attribute leakage in cancelable fingerprint templates from vision transformers and the limits of linear concept erasure*. The repository contains code and aggregate results only. It
+Evaluation code for the IJISS manuscript *Non-identity attribute leakage in cancelable fingerprint templates from vision transformers and the limits of linear concept erasure*. The repository contains code, aggregate results and image lists without image data. It
 contains no fingerprint images and no embeddings: embeddings are biometric data and stay on the server that stores
 the corpus.
 
